@@ -24,7 +24,7 @@
 				'filter 1s ease',
 				'-webkit-filter 1s ease'
 			));
-			@include padding(4em, 4em);
+			@include padding(4em, 2.5em);
 			background-position: center;
 			background-repeat: no-repeat;
 			background-size: cover;
@@ -46,7 +46,7 @@
 			}
 
 			h3 {
-				font-size: 1.75em;
+				font-size: 1.4em;
 				margin-bottom: 0;
 
 				a {
@@ -151,7 +151,7 @@
 
 		@include breakpoint(large) {
 			article {
-				@include padding(4em, 3em);
+				@include padding(4em, 2.5em);
 				height: 30vh;
 				max-height: 30em;
 				min-height: 20em;
@@ -172,7 +172,7 @@
 				min-height: 0;
 
 				h3 {
-					font-size: 1.5em;
+					font-size: 1.25em;
 				}
 			}
 		}
