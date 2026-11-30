@@ -59,7 +59,7 @@
 	body { top: 0 !important; }
 
 	/* Language dropdown */
-	.lang-switcher { position: absolute; right: 8em; top: 0; height: inherit; display: flex; align-items: center; z-index: 10001; }
+	.lang-switcher { position: absolute; right: 3em; top: 0; height: inherit; display: flex; align-items: center; z-index: 10001; }
 	.lang-toggle { background: none; border: 0; box-shadow: none; color: #fff; cursor: pointer; display: flex; align-items: center; gap: .5em; padding: 0 1em; height: auto; line-height: 1; text-transform: none; letter-spacing: normal; }
 	.lang-toggle img, .lang-menu img { width: 20px; height: auto; }
 	.lang-menu { display: none; position: absolute; top: 100%; right: 0; min-width: 10em; margin: 0; padding: .5em 0; list-style: none; background: #242943; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
@@ -99,7 +99,13 @@
 	</div>
 
 	<nav>
-		<a href="#menu">Menu</a>
+		<ul class="top-nav-links">
+			<li><a href="https://gtcolony.com//">Home</a></li>
+			<li><a href="https://gtcolony.com/about.html">About Us</a></li>
+			<li><a href="https://gtcolony.com/solutions.html">Our Solutions</a></li>
+			<li><a href="https://gtcolony.com/contact.html">Contact</a></li>
+		</ul>
+		<a href="#menu" class="burger-toggle" aria-label="Open menu">Menu</a>
 	</nav>
 </header>
 
@@ -295,6 +301,57 @@
         </section>
 
     </div>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="inner">
+            <section>
+                <form action="https://formspree.io/f/xyyojbwr" method="POST">
+                    <div class="field half first">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" />
+                    </div>
+                    <div class="field half">
+                        <label for="email">Email</label>
+                        <input type="text" name="email" id="email" />
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="6"></textarea>
+                    </div>
+                    <ul class="actions">
+                        <li><input type="submit" value="Send Message" class="special" /></li>
+                        <li><input type="reset" value="Clear" /></li>
+                    </ul>
+                </form>
+            </section>
+            <section class="split">
+                <section>
+                    <div class="contact-method">
+                        <span class="icon alt fa-envelope"></span>
+                        <h3>Email</h3>
+                        <a href="mailto:info@gtcolony.com">info@gtcolony.com</a><br />
+                        <a href="mailto:procurement@gtcolony.com">procurement@gtcolony.com</a>
+                    </div>
+                </section>
+                <section>
+                    <div class="contact-method">
+                        <span class="icon alt fa-phone"></span>
+                        <h3>Phone</h3>
+                        <a href="tel:+19176535504">+1 (917) 653-5504</a><br />
+                        <a href="tel:+13478938569">+1 (347) 893-8569</a>
+                    </div>
+                </section>
+                <section>
+                    <div class="contact-method">
+                        <span class="icon alt fa-home"></span>
+                        <h3>Address</h3>
+                        <span>20 Harrison Drive<br />Larchmont, New York 10538<br />United States</span>
+                    </div>
+                </section>
+            </section>
+        </div>
+    </section>
 
     <!-- Footer -->
 <footer id="footer">
