@@ -51,7 +51,7 @@
             <div class="content">
                 <p style="text-transform: uppercase;">{{ site.description }}</p>
                 <ul class="actions">
-                    <li><a href="mailto:bakh@gtcolony.com?subject=GColony Contact" class="button next scrolly">Get Started</a></li>
+                    <li><a href="{{ "/contact.html" | absolute_url }}" class="button next">Get In Touch</a></li>
                 </ul>
             </div>
         </div>
@@ -60,83 +60,65 @@
     <!-- Main -->
     <div id="main">
 
-        <section id="one">
+        <!-- Our Solutions Tiles -->
+        {% include tiles.html %}
+
+        <!-- Selected Manufacturers & Product Technologies -->
+        <section id="manufacturers">
             <div class="inner">
+                <header class="major">
+                    <h2>Selected Manufacturers &amp; Product Technologies</h2>
+                </header>
                 <div class="row">
-                    <style scoped>
-                        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-                    </style>
-                    <div class="col-sm-6 px-2 card" style="width: 16rem;">
-                        <img class="card-img-top" src="assets\images\273043946_4698107946952480_268392692258322560_n.jpg" alt="Card image cap">
-                        <div class="card-body">
-                            <h5 class="card-title">New & Used Cars</h5>
-                            <a href="mailto:bakh@gtcolony.com?subject=GColony Contact: Used Cars" class="btn btn-primary">Purchase</a>
-                        </div>
+                    <div class="6u 12u$(small)">
+                        <h3>Specialty Chemicals &amp; Lubricant Additives</h3>
+                        <p>
+                            G COLONY LLC supports international procurement inquiries involving specialty chemicals and lubricant additive technologies from globally recognized manufacturers, including <strong>Lubrizol</strong>, <strong>Clariant</strong>, and <strong>Italmatch Chemicals</strong>.
+                        </p>
+                        <p>
+                            Our activities focus on identifying appropriate product grades, reviewing technical specifications, coordinating supplier inquiries, and evaluating international sourcing opportunities.
+                        </p>
+                        <p>
+                            We assist industrial customers, lubricant manufacturers, and distributors with procurement requirements involving performance additives, metalworking fluid components, emulsifiers, corrosion inhibitors, and other specialty chemical products.
+                        </p>
+                        <p class="disclaimer-text">
+                            Product availability and supply arrangements are subject to manufacturer or authorized supplier confirmation, applicable export regulations, and commercial requirements.
+                        </p>
                     </div>
-                    <div class="col-sm-6 px-2 card" style="width: 16rem;">
-                        <img class="card-img-top" src="assets\images\photo-1598543785796-37dc6289a018.avif" alt="Card image cap">
-                        <div class="card-body">
-                            <h5 class="card-title">Engine oil</h5>
-                            <a href="mailto:bakh@gtcolony.com?subject=GColony Contact: Engine Oil" class="btn btn-primary">Purchase</a>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 px-2 card" style="width: 16rem;">
-                        <img class="card-img-top" src="assets\images\troy-mortier-6OVv680DNag-unsplash.jpg" alt="Card image cap">
-                        <div class="card-body">
-                            <h5 class="card-title">Used Industrial Vehicles</h5>
-                            <a href="mailto:bakh@gtcolony.com?subject=GColony Contact: Industry Vehicles" class="btn btn-primary">Purchase</a>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 px-2 card" style="width: 16rem;">
-                        <img class="card-img-top" src="assets\images\dylan-mcleod-R2Yxb5nEOTE-unsplash (1).jpg" alt="Card image cap">
-                        <div class="card-body">
-                            <h5 class="card-title">Automotive Lubricants</h5>
-                            <a href="mailto:bakh@gtcolony.com?subject=GColony Contact: Lubricants" class="btn btn-primary">Purchase</a>
-                        </div>
+                    <div class="6u$ 12u$(small)">
+                        <h3>Enterprise IT &amp; AI Infrastructure</h3>
+                        <p>
+                            G COLONY LLC supports international procurement of advanced IT infrastructure, GPU servers, and high-performance computing systems.
+                        </p>
+                        <p>
+                            Our sourcing activities focus on enterprise-grade solutions from leading technology manufacturers, including <strong>Supermicro</strong>, <strong>Dell Technologies</strong>, and other established hardware providers, as well as <strong>NVIDIA</strong> GPU-based computing platforms.
+                        </p>
+                        <p>
+                            We assist qualified corporate buyers with equipment selection, technical configuration review, procurement coordination, and international delivery arrangements, subject to manufacturer availability and applicable compliance requirements.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        {% include tiles.html %}
-
-        <section id="two">
+        <!-- About Us -->
+        <section id="about">
             <div class="inner">
                 <header class="major">
                     <h2>About Us</h2>
                 </header>
                 <p>
                     G Colony LLC is a U.S.-based international trading and procurement company
-                    specializing in automotive spare parts, industrial materials, machinery components, and
-                    global sourcing solutions.
+                    specializing in specialty chemicals, lubricant additives, industrial fluids,
+                    and enterprise IT infrastructure sourcing.
                 </p>
                 <p>
                     The company works with trusted manufacturers, suppliers, and logistics partners
                     worldwide to deliver reliable, efficient, and cost-effective procurement and supply chain
                     services for industrial and commercial clients.
                 </p>
-            </div>
-        </section>
-
-        <section id="three">
-            <div class="inner">
-                <header class="major">
-                    <h2>Business Activities</h2>
-                </header>
-                <p>
-                    Our company specializes in international sourcing, procurement, and supply of
-                    industrial products, advanced technologies, and equipment for customers worldwide.
-                </p>
-                <p>Our areas of expertise include:</p>
-                <ul>
-                    <li>Information Technology (IT) and Data Center Infrastructure</li>
-                    <li>Enterprise Servers, Storage Systems, AI Computing Platforms and Networking Equipment</li>
-                    <li>Industrial Equipment and Machinery</li>
-                    <li>Chemicals, Petrochemicals and Specialty Materials</li>
-                    <li>Oil &amp; Gas Products and Energy Solutions</li>
-                    <li>Medical Equipment and Healthcare Products</li>
-                    <li>Telecommunications Equipment</li>
-                    <li>International Trade, Procurement and Supply Chain Management</li>
+                <ul class="actions">
+                    <li><a href="{{ "/about.html" | absolute_url }}" class="button next">Learn More</a></li>
                 </ul>
             </div>
         </section>

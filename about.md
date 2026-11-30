@@ -2,10 +2,11 @@
 layout: post
 title: About Us
 description: Learn more about G Colony LLC, a U.S.-based international trading and procurement company.
-nav-menu: true
+nav-menu: false
+show_tile: false
 ---
 
-G Colony LLC is a U.S.-based international trading and procurement company specializing in automotive spare parts, industrial materials, machinery components, and global sourcing solutions.
+G Colony LLC is a U.S.-based international trading and procurement company specializing in specialty chemicals, lubricant additives, industrial fluids, and enterprise IT and AI infrastructure sourcing.
 
 The company works with trusted manufacturers, suppliers, and logistics partners worldwide to deliver reliable, efficient, and cost-effective procurement and supply chain services for industrial and commercial clients.
 
@@ -37,13 +38,10 @@ Our company specializes in international sourcing, procurement, and supply of in
 
 Our areas of expertise include:
 
-- Information Technology (IT) and Data Center Infrastructure
-- Enterprise Servers, Storage Systems, AI Computing Platforms and Networking Equipment
-- Industrial Equipment and Machinery
-- Chemicals, Petrochemicals and Specialty Materials
-- Oil & Gas Products and Energy Solutions
-- Medical Equipment and Healthcare Products
-- Telecommunications Equipment
+- AI and Data Center Infrastructure
+- Enterprise Servers, Storage Systems, GPU Computing Platforms and Networking Equipment
+- Lubricants, Base Oils and Industrial Fluids
+- Specialty Chemicals and Performance Additives
 - International Trade, Procurement and Supply Chain Management
 
 ---
@@ -64,4 +62,4 @@ To provide dependable international trading and procurement solutions that suppo
 
 ## Vision
 
-To become a trusted global partner in automotive and industrial supply by delivering reliability, professionalism, and value in every transaction.
+To become a trusted global partner in specialty chemical and industrial technology supply by delivering reliability, professionalism, and value in every transaction.

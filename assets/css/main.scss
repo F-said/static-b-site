@@ -1,4 +1,4 @@
----
+﻿---
 ---
 @import 'libs/vars';
 @import 'libs/functions';
@@ -82,18 +82,36 @@
 #google_translate_element{
 	display: none;
 }
-.card {
-	/* Add shadows to create the "card" effect */
-	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
-	transition: 0.3s;
-  }
-  
-  /* On mouse-over, add a deeper shadow */
-  .card:hover {
-	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
-  }
-  
-  /* Add some padding inside the card container */
-  .container {
-	padding: 2px 16px;
-  }
+
+/* Professional polish utilities */
+.disclaimer-text {
+	font-size: 0.82em;
+	opacity: 0.65;
+	font-style: italic;
+	line-height: 1.6;
+	margin-top: 1em;
+}
+
+section#manufacturers {
+	background-color: rgba(212,212,255,0.025);
+
+	.inner h3 {
+		font-size: 1.0em;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		margin-bottom: 0.8em;
+		padding-bottom: 0.5em;
+		border-bottom: 1px solid rgba(212,212,255,0.15);
+	}
+}
+
+/* Tiles - ensure full area is clickable via the .link overlay */
+.tiles article .link {
+	border: 0;
+	height: 100%;
+	left: 0;
+	position: absolute;
+	top: 0;
+	width: 100%;
+	z-index: 4;
+}
