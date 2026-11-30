@@ -115,3 +115,89 @@ section#manufacturers {
 	width: 100%;
 	z-index: 4;
 }
+/* Top navigation links in header */
+#header nav {
+	display: flex;
+	align-items: center;
+	height: inherit;
+	line-height: inherit;
+}
+
+#header nav .top-nav-links {
+	display: flex;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	height: inherit;
+	align-items: center;
+}
+
+#header nav .top-nav-links li {
+	padding: 0;
+	margin: 0;
+}
+
+#header nav .top-nav-links li a {
+	border: 0;
+	border-bottom: 0;
+	display: block;
+	font-size: 0.75em;
+	font-weight: 600;
+	height: inherit;
+	line-height: inherit;
+	letter-spacing: 0.2em;
+	padding: 0 1em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #fff;
+	opacity: 0.75;
+	transition: opacity 0.2s ease;
+}
+
+#header nav .top-nav-links li a:hover {
+	opacity: 1;
+	color: #9bf1ff !important;
+	border-bottom: 0;
+}
+
+/* Burger toggle — hidden on desktop, shown on small screens */
+#header nav .burger-toggle {
+	display: none;
+	border: 0;
+	font-size: 0.8em;
+	font-weight: 600;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	padding: 0 1.5em 0 0.75em;
+	color: #fff;
+	text-decoration: none;
+	border-bottom: 0;
+	/* keep the hamburger icon from _header.scss */
+	padding-right: 3.325em !important;
+	position: relative;
+}
+
+#header nav .burger-toggle:before,
+#header nav .burger-toggle:after {
+	background-position: center;
+	background-repeat: no-repeat;
+	content: '';
+	display: block;
+	height: 100%;
+	position: absolute;
+	right: 1.5em;
+	top: 0;
+	width: 24px;
+}
+
+@media (max-width: 736px) {
+	#header nav .top-nav-links {
+		display: none;
+	}
+	#header nav .burger-toggle {
+		display: block;
+	}
+	.lang-switcher {
+		display: none !important;
+	}
+}

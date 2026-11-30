@@ -47,12 +47,17 @@
 
 			h3 {
 				font-size: 1.75em;
+				margin-bottom: 0;
 
 				a {
 					&:hover {
 						color: inherit !important;
 					}
 				}
+			}
+
+			p {
+				display: none;
 			}
 
 			.link.primary {
