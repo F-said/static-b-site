@@ -58,9 +58,12 @@
 	iframe.goog-te-banner-frame, .goog-te-banner-frame.skiptranslate { display: none !important; }
 	body { top: 0 !important; }
 
-	/* Language dropdown */
-	.lang-switcher { position: absolute; right: 3em; top: 0; height: inherit; display: flex; align-items: center; z-index: 10001; }
-	.lang-toggle { background: none; border: 0; box-shadow: none; color: #fff; cursor: pointer; display: flex; align-items: center; gap: .5em; padding: 0 1em; height: auto; line-height: 1; text-transform: none; letter-spacing: normal; }
+	/* Language dropdown — sits as a flex item after nav, never overlaps */
+	#header { display: flex; align-items: stretch; }
+	#header .logo { flex: 0 0 auto; }
+	#header nav { flex: 1 1 auto; justify-content: flex-end; }
+	.lang-switcher { flex: 0 0 auto; position: relative; right: auto; top: auto; height: inherit; display: flex; align-items: center; padding-right: 1em; z-index: 10001; }
+	.lang-toggle { background: none; border: 0; box-shadow: none; color: #fff; cursor: pointer; display: flex; align-items: center; gap: .5em; padding: 0 0.75em; height: auto; line-height: 1; text-transform: none; letter-spacing: normal; white-space: nowrap; }
 	.lang-toggle img, .lang-menu img { width: 20px; height: auto; }
 	.lang-menu { display: none; position: absolute; top: 100%; right: 0; min-width: 10em; margin: 0; padding: .5em 0; list-style: none; background: #242943; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 	.lang-menu.open { display: block; }
