@@ -197,7 +197,8 @@ section#manufacturers {
 	#header nav .burger-toggle {
 		display: block;
 	}
+	/* keep lang switcher visible next to burger on mobile */
 	.lang-switcher {
-		display: none !important;
+		padding-right: 0.5em;
 	}
 }
