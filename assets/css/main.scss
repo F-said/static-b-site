@@ -202,3 +202,63 @@ section#manufacturers {
 		padding-right: 0.5em;
 	}
 }
+
+/* ── Translator dropdown font size ── */
+.lang-toggle,
+.lang-menu a {
+	font-size: 0.72em;
+	letter-spacing: 0.05em;
+}
+
+/* ── Solution page layout helpers ── */
+.page-intro {
+	font-size: 1.05em;
+	line-height: 1.75;
+	max-width: 44em;
+	margin-bottom: 2.5em;
+	border-left: 3px solid rgba(212,212,255,0.25);
+	padding-left: 1.25em;
+}
+
+.page-columns {
+	display: flex;
+	gap: 3em;
+	margin-bottom: 2.5em;
+}
+
+.page-col {
+	flex: 1 1 0;
+}
+
+.page-col h2 {
+	font-size: 1em;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	margin-bottom: 0.9em;
+	padding-bottom: 0.4em;
+	border-bottom: 1px solid rgba(212,212,255,0.15);
+}
+
+.contact-strip {
+	display: flex;
+	gap: 1em;
+	flex-wrap: wrap;
+	margin: 1.25em 0 1em;
+}
+
+.inline-contact {
+	font-size: 0.9em;
+	line-height: 2;
+	opacity: 0.85;
+}
+
+.inline-contact .icon {
+	opacity: 0.6;
+}
+
+@media (max-width: 736px) {
+	.page-columns {
+		flex-direction: column;
+		gap: 1.5em;
+	}
+}

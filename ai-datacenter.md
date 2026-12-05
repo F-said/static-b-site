@@ -2,31 +2,53 @@
 layout: post
 title: AI & Data Center Infrastructure
 description: Enterprise IT infrastructure, GPU servers, and high-performance computing systems for global buyers.
-image: assets/images/photo-1611906592164-6c588dacd547.avif
+image: assets/images/taylor-vick-M5tzZtFCOfs-unsplash-server.jpg
 nav-menu: false
 show_tile: true
 ---
 
-G COLONY LLC supports international procurement of advanced IT infrastructure, GPU servers, and high-performance computing systems.
+<div class="page-intro">
+<p>G COLONY LLC works with qualified corporate buyers on procurement of enterprise IT hardware — from GPU compute clusters to full data center infrastructure. We coordinate directly with established manufacturers and handle the sourcing, configuration review, and international delivery logistics.</p>
+</div>
 
-Our sourcing activities focus on enterprise-grade solutions from leading technology manufacturers, including Supermicro, Dell Technologies, and other established hardware providers, as well as NVIDIA GPU-based computing platforms.
+<div class="page-columns">
+<div class="page-col">
 
-We assist qualified corporate buyers with equipment selection, technical configuration review, procurement coordination, and international delivery arrangements, subject to manufacturer availability and applicable compliance requirements.
+## What We Source
+
+- GPU servers and AI training/inference platforms (NVIDIA-based)
+- Enterprise rack and blade servers — Supermicro, Dell Technologies
+- NVMe and high-density storage arrays
+- Hyperconverged infrastructure
+- Data center networking and switching equipment
+- Power distribution and precision cooling systems
+
+</div>
+<div class="page-col">
+
+## Who We Work With
+
+We handle procurement for corporate technology buyers, data center operators, and system integrators that need bulk or project-based hardware sourcing with international delivery.
+
+Engagements typically involve equipment selection support, configuration review, supplier coordination, and export compliance review. All arrangements are subject to manufacturer availability and applicable regulatory requirements.
+
+</div>
+</div>
 
 ---
 
-### What We Source
+## Get in Touch
 
-- GPU computing servers and AI training/inference platforms
-- Enterprise rack servers, blade systems, and high-density computing
-- Storage systems, NVMe arrays, and hyperconverged infrastructure
-- Data center networking equipment
-- Power distribution units and cooling infrastructure
+Ready to discuss a procurement requirement? Download our Corporate KYC form, complete it, and send it back along with your enquiry.
 
-### Who We Work With
+<div class="contact-strip">
+<a href="/assets/pdfs/GColony_Corporate_KYC_Form.pdf" class="button special small" download><span class="icon fa-file-pdf-o"></span> &nbsp;Download KYC Form</a>
+<a href="/contact.html" class="button small">Contact Page</a>
+</div>
 
-We work with qualified corporate buyers, technology integrators, and data center operators requiring bulk procurement or project-based sourcing of enterprise hardware.
+<div class="inline-contact">
+<span><span class="icon fa-envelope-o"></span> &nbsp;<a href="mailto:info@gtcolony.com">info@gtcolony.com</a> &nbsp;·&nbsp; <a href="mailto:procurement@gtcolony.com">procurement@gtcolony.com</a></span><br>
+<span><span class="icon fa-phone"></span> &nbsp;<a href="tel:+19176535504">+1 (917) 653-5504</a> &nbsp;·&nbsp; <a href="tel:+13478938569">+1 (347) 893-8569</a></span>
+</div>
 
----
-
-Please contact us below for procurement inquiries.
+<p class="disclaimer-text">Photo by <a href="https://unsplash.com/@tvick?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Taylor Vick</a> on <a href="https://unsplash.com/photos/cable-network-M5tzZtFCOfs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>.</p>

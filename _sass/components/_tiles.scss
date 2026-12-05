@@ -48,6 +48,14 @@
 				&.major {
 					width: 100%;
 					max-width: 100%;
+
+					// Kill the default ::after line that renders above the title
+					> :first-child {
+						width: auto;
+						&:after {
+							display: none;
+						}
+					}
 				}
 			}
 
@@ -55,6 +63,10 @@
 				font-size: 1.1em;
 				line-height: 1.2;
 				margin-bottom: 0;
+
+				&:after {
+					display: none;
+				}
 
 				a {
 					&:hover {
