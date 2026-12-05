@@ -210,7 +210,41 @@ section#manufacturers {
 	letter-spacing: 0.05em;
 }
 
-/* ── Solution page layout helpers ── */
+/* ── Home contact section: three boxes side by side ── */
+#contact > .inner > .split {
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+	padding: 0;
+}
+
+#contact > .inner > .split > * {
+	flex: 1 1 0;
+	padding: 3em 2em !important;
+	border-right: solid 1px rgba(212,212,255,0.1);
+}
+
+#contact > .inner > .split > *:last-child {
+	border-right: 0;
+}
+
+#contact > .inner > .split > *:before {
+	display: none !important;
+}
+
+@media (max-width: 736px) {
+	#contact > .inner > .split {
+		flex-direction: column;
+	}
+	#contact > .inner > .split > * {
+		border-right: 0;
+		border-top: solid 1px rgba(212,212,255,0.1);
+		padding: 2em 0 !important;
+	}
+	#contact > .inner > .split > *:first-child {
+		border-top: 0;
+	}
+}
 .page-intro-text {
 	font-size: 1.05em;
 	line-height: 1.8;
@@ -228,6 +262,17 @@ section#manufacturers {
 
 .page-col {
 	flex: 1 1 0;
+}
+
+.page-col h3,
+.page-cta h3 {
+	font-size: 0.75em !important;
+	letter-spacing: 0.15em;
+	text-transform: uppercase;
+	opacity: 0.6;
+	margin-bottom: 0.9em;
+	padding-bottom: 0.4em;
+	border-bottom: 1px solid rgba(212,212,255,0.12);
 }
 
 .col-heading {
