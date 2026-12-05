@@ -49,11 +49,12 @@
 					width: 100%;
 					max-width: 100%;
 
-					// Kill the default ::after line that renders above the title
 					> :first-child {
 						width: auto;
 						&:after {
-							display: none;
+							content: none !important;
+							display: none !important;
+							height: 0 !important;
 						}
 					}
 				}
@@ -65,7 +66,9 @@
 				margin-bottom: 0;
 
 				&:after {
-					display: none;
+					content: none !important;
+					display: none !important;
+					height: 0 !important;
 				}
 
 				a {
