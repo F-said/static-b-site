@@ -1,32 +1,37 @@
-<!-- Footer -->
-<footer id="footer">
-	<div class="inner">
-		<ul class="icons">
-			{% for key_value in site.socials %}
-				{% if key_value[1] %}
-					<li>
-						<a href="{{ key_value[1] }}" class="icon alt fa-{{ key_value[0] | downcase }}" target="_blank" rel="noopener noreferrer" aria-label="{{ key_value[0] }}">
-							<span class="label">{{ key_value[0] }}</span>
-						</a>
-					</li>
-				{% endif %}
-			{% endfor %}
-		</ul>
-		<ul class="copyright">
-			<li>&copy; {{ site.title }} {{ site.subtitle }}</li>
-			<li>Design: <a href="https://html5up.net" target="_blank">HTML5 UP</a></li>
-			<li>Jekyll integration: <a href="http://andrewbanchi.ch" target="_blank">Andrew Banchich</a></li>
-		</ul>
-	</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <p class="footer-logo">G&nbsp;COLONY&nbsp;LLC</p>
+        <p class="footer-tagline">Technology &amp; materials for industrial buyers.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Divisions</h3>
+        <ul>
+          <li><a href="/it-ai/">IT &amp; AI Infrastructure</a></li>
+          <li><a href="/lubricants-additives/">Lubricants &amp; Additives</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/compliance/">Compliance &amp; KYC</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/request-a-quote/">Request a Quote</a></li>
+          <li><a href="/privacy/">Privacy Notice</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+          <li><a href="mailto:{{ site.contact.procurement_email }}">{{ site.contact.procurement_email }}</a></li>
+          <li><a href="{{ site.contact.phone_href }}">{{ site.contact.phone }}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ "now" | date: "%Y" }} G COLONY LLC. All rights reserved.</p>
+    </div>
+  </div>
 </footer>
-
-</div>
-
-<!-- Scripts -->
-	<script src="{{ "assets/js/jquery.min.js" | absolute_url }}"></script>
-	<script src="{{ "assets/js/jquery.scrolly.min.js" | absolute_url }}"></script>
-	<script src="{{ "assets/js/jquery.scrollex.min.js" | absolute_url }}"></script>
-	<script src="{{ "assets/js/skel.min.js" | absolute_url }}"></script>
-	<script src="{{ "assets/js/util.js" | absolute_url }}"></script>
-	<!--[if lte IE 8]><script src="{{ "assets/js/ie/respond.min.js" | absolute_url }}"></script><![endif]-->
-	<script src="{{ "assets/js/main.js" | absolute_url }}"></script>

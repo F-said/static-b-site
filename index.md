@@ -1,11 +1,8 @@
 ---
 layout: home
 title: Home
-landing-title: 'GColony LLC'
-description: null
-image: null
-author: null
-show_tile: false
+description: >-
+  G COLONY LLC — international procurement for data center and industrial
+  applications. IT & AI infrastructure, lubricants and additives for industrial buyers.
+sitemap: false
 ---
-
-GColony LLC 

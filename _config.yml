@@ -1,29 +1,31 @@
 # site settings
-title: GColony LLC
-subtitle:
-email: bakh@gtcolony.com
-description: Over 20 years of experience in international trade and procurement.
+title: G COLONY LLC
+email: info@gtcolony.com
+description: >-
+  International procurement for data center and industrial applications.
+  G COLONY LLC supplies IT & AI infrastructure and lubricants & additives
+  to industrial buyers worldwide.
 baseurl: # the subpath of your site, e.g. /blog
 url: "https://gtcolony.com" # the base hostname & protocol for your site
-author:
-street_address: 20 Harrison Drive
-city: Larchmont
-state: New York
-zip_code: 10538
-country: United States of America
-phone: +1(917)-653-5504
 
-# homepage tiles
-tiles-source: pages # accepts "posts" or "pages"
-tiles-count: 3
+contact:
+  email: info@gtcolony.com
+  procurement_email: procurement@gtcolony.com
+  phone: "+1 (917) 653-5504"
+  phone_href: tel:+19176535504
+  phone2: "+1 (347) 893-8569"
+  phone2_href: tel:+13478938569
+  address: "20 Harrison Drive, Larchmont, New York 10538, United States"
 
-# social settings (key must match name of font awesome icon)
-# see https://fontawesome.com/icons?d=gallery&p=2&s=brands
-# Icons are not shown if value is empty
-# You need to restart jekyll for changes to have an effect
-socials:
-  LinkedIn:
-  Facebook:
+company:
+  registered_in: United States
+  incorporated: September 25, 2015
+  status: Active
+  tax_id: 47-5177032
+  president: Bakhtyar Saidmuratov
+  managing_partner: Yuriy Vinogradov
+
+kyc_form: "/assets/pdfs/GColony_Corporate_KYC_Form.pdf"
 
 # build settings
 markdown: kramdown
@@ -31,8 +33,14 @@ markdown: kramdown
 sass:
   style: compressed
 
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
 exclude:
-- "*.gemspec"
-- LICENSE.md
-- CONTRIBUTING.md
-- README.md 
+  - "*.gemspec"
+  - LICENSE.md
+  - CONTRIBUTING.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock

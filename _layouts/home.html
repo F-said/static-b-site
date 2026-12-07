@@ -1,163 +1,45 @@
-<!DOCTYPE html>
-<!--
-	Forty by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-
-{% include head.html %}
-
-<body>
-    <!-- Messenger Chat Plugin Code -->
-    <div id="fb-root"></div>
-
-    <!-- Your Chat Plugin code -->
-    <div id="fb-customer-chat" class="fb-customerchat">
+---
+layout: default
+---
+<section class="home-hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="hero-kicker">G COLONY LLC</p>
+      <h1>Technology &amp; materials<br />for industrial buyers</h1>
+      <p class="hero-sub">International procurement for data center and industrial applications.</p>
+      <a href="/request-a-quote/" class="btn btn-teal">Request a Quote</a>
     </div>
+  </div>
+</section>
 
-    <script>
-    var chatbox = document.getElementById('fb-customer-chat');
-    chatbox.setAttribute("page_id", "100599429257069");
-    chatbox.setAttribute("attribution", "biz_inbox");
-    </script>
-
-    <!-- Your SDK code -->
-    <script>
-    window.fbAsyncInit = function() {
-        FB.init({
-        xfbml            : true,
-        version          : 'v13.0'
-        });
-    };
-
-    (function(d, s, id) {
-        var js, fjs = d.getElementsByTagName(s)[0];
-        if (d.getElementById(id)) return;
-        js = d.createElement(s); js.id = id;
-        js.src = 'https://connect.facebook.net/ru_RU/sdk/xfbml.customerchat.js';
-        fjs.parentNode.insertBefore(js, fjs);
-    }(document, 'script', 'facebook-jssdk'));
-    </script>
-
-    {% include header.html %}
-
-    <!-- Banner -->
-    <section id="banner" class="major">
-        <div class="inner">
-            <header class="major">
-                <h1>{{ page.landing-title }}</h1>
-            </header>
-            <div class="content">
-                <p style="text-transform: uppercase;">{{ site.description }}</p>
-                <ul class="actions">
-                    <li><a href="{{ "/contact.html" | absolute_url }}" class="button next">Get In Touch</a></li>
-                </ul>
-            </div>
+<section class="divisions">
+  <div class="container">
+    <h2 class="section-title">Our core divisions</h2>
+    <div class="division-grid">
+      <a href="/it-ai/" class="division-card division-it">
+        <div class="division-body">
+          <h3>IT &amp; AI Infrastructure</h3>
+          <p>Enterprise servers, AI systems and GPUs.</p>
+          <span class="division-link">Explore products <span aria-hidden="true">&rarr;</span></span>
         </div>
-    </section>
-
-    <!-- Main -->
-    <div id="main">
-
-        <!-- Our Solutions Tiles -->
-        {% include tiles.html %}
-
-        <!-- Selected Manufacturers & Product Technologies -->
-        <section id="manufacturers">
-            <div class="inner">
-                <header class="major">
-                    <h2>Selected Manufacturers &amp; Product Technologies</h2>
-                </header>
-                <div class="row">
-                    <div class="6u 12u$(small)">
-                        <h3>Specialty Chemicals &amp; Lubricant Additives</h3>
-                        <p>
-                            G COLONY LLC supports international procurement inquiries involving specialty chemicals and lubricant additive technologies from globally recognized manufacturers, including <strong>Lubrizol</strong>, <strong>Clariant</strong>, and <strong>Italmatch Chemicals</strong>.
-                        </p>
-                        <p>
-                            Our activities focus on identifying appropriate product grades, reviewing technical specifications, coordinating supplier inquiries, and evaluating international sourcing opportunities.
-                        </p>
-                        <p>
-                            We assist industrial customers, lubricant manufacturers, and distributors with procurement requirements involving performance additives, metalworking fluid components, emulsifiers, corrosion inhibitors, and other specialty chemical products.
-                        </p>
-                        <p class="disclaimer-text">
-                            Product availability and supply arrangements are subject to manufacturer or authorized supplier confirmation, applicable export regulations, and commercial requirements.
-                        </p>
-                    </div>
-                    <div class="6u$ 12u$(small)">
-                        <h3>Enterprise IT &amp; AI Infrastructure</h3>
-                        <p>
-                            G COLONY LLC supports international procurement of advanced IT infrastructure, GPU servers, and high-performance computing systems.
-                        </p>
-                        <p>
-                            Our sourcing activities focus on enterprise-grade solutions from leading technology manufacturers, including <strong>Supermicro</strong>, <strong>Dell Technologies</strong>, and other established hardware providers, as well as <strong>NVIDIA</strong> GPU-based computing platforms.
-                        </p>
-                        <p>
-                            We assist qualified corporate buyers with equipment selection, technical configuration review, procurement coordination, and international delivery arrangements, subject to manufacturer availability and applicable compliance requirements.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Us -->
-        <section id="about">
-            <div class="inner">
-                <header class="major">
-                    <h2>About Us</h2>
-                </header>
-                <p>
-                    G Colony LLC is a U.S.-based international trading and procurement company
-                    specializing in specialty chemicals, lubricant additives, industrial fluids,
-                    and enterprise IT infrastructure sourcing.
-                </p>
-                <p>
-                    The company works with trusted manufacturers, suppliers, and logistics partners
-                    worldwide to deliver reliable, efficient, and cost-effective procurement and supply chain
-                    services for industrial and commercial clients.
-                </p>
-                <ul class="actions">
-                    <li><a href="{{ "/about.html" | absolute_url }}" class="button next">Learn More</a></li>
-                </ul>
-            </div>
-        </section>
-
+      </a>
+      <a href="/lubricants-additives/" class="division-card division-lub">
+        <div class="division-body">
+          <h3>Lubricants &amp; Additives</h3>
+          <p>Finished lubricants, base oils and additives.</p>
+          <span class="division-link">Explore products <span aria-hidden="true">&rarr;</span></span>
+        </div>
+      </a>
     </div>
+  </div>
+</section>
 
-    <!-- Contact -->
-    <section id="contact">
-        <div class="inner">
-            <section class="split">
-                <section>
-                    <div class="contact-method">
-                        <span class="icon alt fa-envelope"></span>
-                        <h3>Email</h3>
-                        <a href="mailto:info@gtcolony.com">info@gtcolony.com</a><br />
-                        <a href="mailto:procurement@gtcolony.com">procurement@gtcolony.com</a>
-                    </div>
-                </section>
-                <section>
-                    <div class="contact-method">
-                        <span class="icon alt fa-phone"></span>
-                        <h3>Phone</h3>
-                        <a href="tel:+19176535504">+1 (917) 653-5504</a><br />
-                        <a href="tel:+13478938569">+1 (347) 893-8569</a>
-                    </div>
-                </section>
-                <section>
-                    <div class="contact-method">
-                        <span class="icon alt fa-home"></span>
-                        <h3>Address</h3>
-                        <span>20 Harrison Drive<br />Larchmont, New York 10538<br />United States</span>
-                    </div>
-                </section>
-            </section>
-        </div>
-    </section>
-
-    {% include footer.html %}
-
-</body>
-
-</html>
+<section class="strip">
+  <div class="container strip-grid">
+    <div>
+      <h3>Buyer-ready sourcing</h3>
+      <p>Direct routes from product category to a quote, with compliance and KYC handled up front.</p>
+    </div>
+    <a href="/request-a-quote/" class="btn btn-outline">Request a Quote</a>
+  </div>
+</section>
